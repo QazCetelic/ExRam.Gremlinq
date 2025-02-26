@@ -78,6 +78,10 @@
         public static TConfigurator AuthenticateBy<TConfigurator>(this ExRam.Gremlinq.Providers.Core.IProviderConfigurator<TConfigurator, ExRam.Gremlinq.Providers.Core.IPoolGremlinqClientFactory<ExRam.Gremlinq.Providers.Core.IWebSocketGremlinqClientFactory>> configurator, string username, string password)
             where TConfigurator : ExRam.Gremlinq.Providers.Core.IProviderConfigurator<TConfigurator, ExRam.Gremlinq.Providers.Core.IPoolGremlinqClientFactory<ExRam.Gremlinq.Providers.Core.IWebSocketGremlinqClientFactory>> { }
     }
+    public static class RequestMessageExtensions
+    {
+        public static Gremlin.Net.Driver.Messages.RequestMessage.Builder Rebuild(this Gremlin.Net.Driver.Messages.RequestMessage message) { }
+    }
     public static class WebSocketGremlinqClientFactory
     {
         public static readonly ExRam.Gremlinq.Providers.Core.IWebSocketGremlinqClientFactory LocalHost;

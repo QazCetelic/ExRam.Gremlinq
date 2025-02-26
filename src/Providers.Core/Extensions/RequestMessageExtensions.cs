@@ -9,9 +9,9 @@ using Gremlin.Net.Process.Traversal;
 
 namespace ExRam.Gremlinq.Providers.Core
 {
-    internal static class RequestMessageExtensions
+    public static class RequestMessageExtensions
     {
-        public static GroovyGremlinScript? TryGetGroovyScript(this RequestMessage requestMessage, IGremlinQueryEnvironment environment, bool includeBindings)
+        internal static GroovyGremlinScript? TryGetGroovyScript(this RequestMessage requestMessage, IGremlinQueryEnvironment environment, bool includeBindings)
         {
             if (requestMessage.Operation == Tokens.OpsBytecode)
             {
